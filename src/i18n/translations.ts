@@ -3,7 +3,7 @@ export type SupportedLanguage = 'en' | 'hi';
 export const TRANSLATIONS = {
   en: {
     // Brand & Top Nav
-    brandName: 'RoadGuard',
+    brandName: 'NAVIGANT',
     brandTag: 'India Road Safety',
     navNavigation: 'Navigation',
     navDashboard: 'Safety Dashboard',
@@ -19,9 +19,9 @@ export const TRANSLATIONS = {
       'Drivers will be able to report potholes, roadblocks, and hazards directly on the map once backend persistence is added.',
 
     // Auth Screens
-    authLoginTitle: 'Sign in to RoadGuard',
+    authLoginTitle: 'Sign in to NAVIGANT',
     authLoginSubtitle: 'Access your road safety preferences and trip history.',
-    authSignUpTitle: 'Create a RoadGuard Account',
+    authSignUpTitle: 'Create a NAVIGANT Account',
     authSignUpSubtitle: 'Join India’s road-safety navigation community.',
     emailLabel: 'Email address',
     emailPlaceholder: 'driver@example.com',
@@ -207,8 +207,8 @@ export const TRANSLATIONS = {
       'Push notifications for nearby hazards (requires backend — upcoming).',
     secPrivacy: 'Privacy & Location',
     privacyDesc:
-      'RoadGuard only requests your browser GPS location when you explicitly click "Use my current location" or the Locate button. Coordinates are used strictly in-browser for Nominatim/OSRM routing and are never stored on a server.',
-    secAbout: 'About RoadGuard',
+      'NAVIGANT only requests your browser GPS location when you explicitly click "Use my current location" or the Locate button. Coordinates are used strictly in-browser for Nominatim/OSRM routing and are never stored on a server.',
+    secAbout: 'About NAVIGANT',
     aboutVersion: 'Version: 1.0.0-poc (India Road Safety)',
     aboutAttribution:
       'Map tiles © OpenStreetMap contributors. Search via Nominatim. Routing via OSRM. Road tags via Overpass API. Official statistics from MoRTH Road Accidents in India 2022.',
@@ -217,7 +217,7 @@ export const TRANSLATIONS = {
   },
   hi: {
     // Brand & Top Nav
-    brandName: 'रोडगार्ड',
+    brandName: 'NAVIGANT',
     brandTag: 'भारत सड़क सुरक्षा',
     navNavigation: 'नेविगेशन',
     navDashboard: 'सुरक्षा डैशबोर्ड',
@@ -233,9 +233,9 @@ export const TRANSLATIONS = {
       'बैकएंड जुड़ने के बाद ड्राइवर सीधे मानचित्र पर गड्ढों, सड़क अवरोधों और खतरों की रिपोर्ट कर सकेंगे।',
 
     // Auth Screens
-    authLoginTitle: 'रोडगार्ड में लॉगिन करें',
+    authLoginTitle: 'NAVIGANT में लॉगिन करें',
     authLoginSubtitle: 'अपनी सड़क सुरक्षा प्राथमिकताएँ और यात्रा इतिहास देखें।',
-    authSignUpTitle: 'रोडगार्ड खाता बनाएँ',
+    authSignUpTitle: 'NAVIGANT खाता बनाएँ',
     authSignUpSubtitle: 'भारत के सड़क-सुरक्षा नेविगेशन समुदाय से जुड़ें।',
     emailLabel: 'ईमेल पता',
     emailPlaceholder: 'driver@example.com',
@@ -422,8 +422,8 @@ export const TRANSLATIONS = {
       'आसपास के खतरों के लिए पुश सूचनाएँ (बैकएंड आवश्यक — आगामी सुविधा)।',
     secPrivacy: 'गोपनीयता और लोकेशन',
     privacyDesc:
-      'रोडगार्ड केवल तब आपकी ब्राउज़र GPS लोकेशन का अनुरोध करता है जब आप "मेरा वर्तमान स्थान उपयोग करें" या लोकेट बटन दबाते हैं। निर्देशांक केवल मार्ग खोजने के लिए उपयोग होते हैं और किसी सर्वर पर सहेजे नहीं जाते।',
-    secAbout: 'रोडगार्ड के बारे में',
+      'NAVIGANT केवल तब आपकी ब्राउज़र GPS लोकेशन का अनुरोध करता है जब आप "मेरा वर्तमान स्थान उपयोग करें" या लोकेट बटन दबाते हैं। निर्देशांक केवल मार्ग खोजने के लिए उपयोग होते हैं और किसी सर्वर पर सहेजे नहीं जाते।',
+    secAbout: 'NAVIGANT के बारे में',
     aboutVersion: 'संस्करण: 1.0.0-poc (भारत सड़क सुरक्षा)',
     aboutAttribution:
       'मानचित्र टाइल्स © OpenStreetMap योगदानकर्ता। खोज: Nominatim। मार्ग: OSRM। सड़क टैग: Overpass API। आधिकारिक आँकड़े: MoRTH रोड एक्सीडेंट्स इन इंडिया 2022।',

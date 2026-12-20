@@ -1,8 +1,10 @@
-# RoadGuard
+# NAVIGANT
 
-**India road-safety navigation dashboard (hackathon proof of concept)**
+**Don't Just Find a Route. Find a Safer Way.**
 
-RoadGuard is a client-side web application that helps drivers plan routes in India and see road-safety context on a map: posted speed-limit comparison from a **simulated** demo trip, mapped OpenStreetMap infrastructure along a calculated route, official historical crash statistics at the **state/national aggregate** level, and clearly labelled sample hazards for demonstration.
+NAVIGANT – An Intelligent Road Safety and Navigation Platform for Safer Rural Roads and Highways.
+
+NAVIGANT is a client-side web application that helps drivers plan routes in India and see road-safety context on a map: posted speed-limit comparison from a **simulated** demo trip, mapped OpenStreetMap infrastructure along a calculated route, official historical crash statistics at the **state/national aggregate** level, and clearly labelled sample hazards for demonstration.
 
 It is built for the IIT Madras Road Safety Hackathon theme **Safer Speeds on Rural Roads and Highways**. It is a frontend-only prototype. It does **not** provide live traffic, verified real-time accident feeds, real vehicle telemetry, or operational overspeed prevention.
 
@@ -18,13 +20,13 @@ Publicly available data is also fragmented:
 - Official MoRTH figures are **historical, aggregated** crash counts, not GPS black-spot coordinates.
 - Government incident systems such as e-DAR / iRAD are not openly usable from an unauthenticated browser app.
 
-RoadGuard shows how those layers can sit together in one interface **without** mixing them up or presenting demo data as official.
+NAVIGANT shows how those layers can sit together in one interface **without** mixing them up or presenting demo data as official.
 
 ---
 
-## What RoadGuard is (and is not)
+## What NAVIGANT is (and is not)
 
-| RoadGuard **does** | RoadGuard **does not** |
+| NAVIGANT **does** | NAVIGANT **does not** |
 | --- | --- |
 | Plan driving routes in India with real OSM search and OSRM geometry | Monitor live traffic or congestion |
 | Request browser GPS **only** when the user clicks locate / “Use my current location” | Stream real vehicle speed, OBD-II, or phone telemetry |
@@ -69,7 +71,7 @@ RoadGuard shows how those layers can sit together in one interface **without** m
 - Map layer toggles (demo hazards, OSM infra, state boundaries).
 - Navigation HUD and in-map hazard warning toggles.
 - Push notifications: **disabled / upcoming** (needs a backend).
-- Privacy note: GPS is on-demand and not sent to a RoadGuard server.
+- Privacy note: GPS is on-demand and not sent to a NAVIGANT server.
 
 ### Account UI (preview)
 
@@ -105,7 +107,7 @@ No paid APIs and **no environment variables** are required. Public OSM services 
 ## Project structure
 
 ```text
-RoadGuard/
+NAVIGANT/
 ├── index.html                      # App shell, theme boot script
 ├── package.json
 ├── tsconfig.json
@@ -141,7 +143,7 @@ RoadGuard/
     │   ├── navigationService.ts    # Nominatim + OSRM
     │   └── overpassService.ts      # OSM infrastructure along the route
     ├── types/
-    │   └── roadguard.ts
+    │   └── roadguard.ts            # Shared types (internal filename unchanged)
     └── utils/
         └── routeHazardFilter.ts    # Keep hazards near the OSRM polyline
 ```
@@ -159,8 +161,10 @@ RoadGuard/
 
 ## Installation and local setup (macOS / Linux)
 
+From the NAVIGANT project directory:
+
 ```bash
-cd RoadGuard
+cd NAVIGANT
 npm install
 ```
 
@@ -204,7 +208,7 @@ npm run preview
 
 ## Data sources and limitations
 
-RoadGuard **labels data by class** so demo content is not presented as official or live.
+NAVIGANT **labels data by class** so demo content is not presented as official or live.
 
 ### 1. OpenStreetMap data (real mapped data)
 
@@ -273,7 +277,7 @@ Verified and community-reported hazard lists exist in code but are **empty** unt
 
 ## Privacy
 
-RoadGuard requests browser location only after **Use my current location** or the map locate control. Coordinates are used in-browser for Nominatim/OSRM and are not stored on a RoadGuard server (there is none). Theme, language, units, and layer toggles stay in `localStorage`.
+NAVIGANT requests browser location only after **Use my current location** or the map locate control. Coordinates are used in-browser for Nominatim/OSRM and are not stored on a NAVIGANT server (there is none). Theme, language, units, and layer toggles stay in `localStorage`.
 
 ---
 

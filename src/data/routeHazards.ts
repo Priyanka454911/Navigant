@@ -33,7 +33,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8902,
     locationDescription: 'AB Road near LIG Link (Sample Demo)',
     reportedAt: '2026-12-19 10:15 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
   {
@@ -43,7 +43,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8869,
     locationDescription: 'LIG Square Metro Corridor (Sample Demo)',
     reportedAt: '2026-12-19 09:40 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
   {
@@ -53,7 +53,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8781,
     locationDescription: 'MG Road – High Court Bend (Sample Demo)',
     reportedAt: '2026-12-19 08:30 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
   {
@@ -63,7 +63,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8622,
     locationDescription: 'Regal – Rajwada Low-Lying Stretch (Sample Demo)',
     reportedAt: '2026-12-19 07:50 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
   {
@@ -73,7 +73,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8794,
     locationDescription: 'Navlakha – Ring Road Stretch (Sample Demo)',
     reportedAt: '2026-12-18 22:10 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
   {
@@ -83,7 +83,7 @@ export const DEMO_ROUTE_HAZARDS: RouteHazardReport[] = [
     lng: 75.8685,
     locationDescription: 'Bhawarkua Junction Approach (Sample Demo)',
     reportedAt: '2026-12-19 11:05 IST',
-    source: 'RoadGuard Demo Dataset',
+    source: 'NAVIGANT Demo Dataset',
     verificationStatus: 'Demo',
   },
 ];
