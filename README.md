@@ -290,4 +290,4 @@ Map data and tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) c
 ### Team Members
 
 1. **Priyanka Das** — Team Lead & Project Developer
-2. **Anvesh Shingare** — Developer & Technical Contributor
+2. **Anvesh Shingare** — Ideation and Concept Developer
