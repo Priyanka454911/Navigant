@@ -285,8 +285,9 @@ Map data and tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) c
 
 ## Team
 
-- **Team name:** *[Traffic_Titans]*
-- **Members:** *[**Team Members:**
+- **Team Name:** Traffic_Titans
+
+### Team Members
 
 1. **Priyanka Das** — Team Lead & Project Developer
-2. **Anvesh Shingare** — Developer & Technical Contributor]*
+2. **Anvesh Shingare** — Developer & Technical Contributor
